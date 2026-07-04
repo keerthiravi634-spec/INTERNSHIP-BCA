@@ -1,0 +1,45 @@
+body{
+    margin:0;
+    font-family:Verdana;
+    background:#eef2f3;
+}
+
+header{
+    background:#232f3e;
+    color:white;
+    padding:20px;
+    text-align:center;
+}
+
+input{
+    padding:10px;
+    border-radius:5px;
+    border:none;
+}
+
+button{
+    padding:10px 15px;
+    background:#ff9900;
+    border:none;
+    border-radius:5px;
+}
+
+.products{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    padding:30px;
+}
+
+.card{
+    background:white;
+    width:220px;
+    padding:15px;
+    border-radius:15px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.2);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}

@@ -1,0 +1,21 @@
+body{
+    font-family:Arial;
+    background:#eeeeee;
+}
+
+.dashboard{
+    width:700px;
+    margin:auto;
+}
+
+.dashboard div{
+    width:150px;
+    height:100px;
+    background:#4CAF50;
+    color:white;
+    float:left;
+    margin:10px;
+    text-align:center;
+    line-height:100px;
+    border-radius:10px;
+}

@@ -1,0 +1,57 @@
+body{
+    margin:0;
+    font-family:Verdana;
+    background:#eef2f3;
+}
+
+header{
+    background:linear-gradient(to right,#004e92,#000428);
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+nav{
+    background:#222;
+    padding:15px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    margin:20px;
+    text-decoration:none;
+}
+
+.hero{
+    text-align:center;
+    padding:70px;
+    background:white;
+}
+
+button{
+    background:#0077ff;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:5px;
+}
+
+.courses{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    padding:40px;
+}
+
+.card{
+    background:white;
+    width:220px;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}

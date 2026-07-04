@@ -1,0 +1,41 @@
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#f2f2f2;
+}
+
+.container{
+    width:320px;
+    margin:80px auto;
+    background:white;
+    padding:20px;
+    text-align:center;
+    border-radius:10px;
+    box-shadow:0 0 10px gray;
+}
+
+img{
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    margin-bottom:15px;
+}
+
+h2{
+    color:#0077cc;
+}
+
+button{
+    width:90%;
+    padding:10px;
+    margin:8px;
+    border:none;
+    border-radius:5px;
+    color:white;
+    cursor:pointer;
+    background:#0077cc;
+}
+
+button:hover{
+    background:#005fa3;
+}

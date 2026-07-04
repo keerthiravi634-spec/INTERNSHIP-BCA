@@ -1,0 +1,33 @@
+body{
+    margin:0;
+    font-family:Verdana;
+    background:#fff8f0;
+}
+
+header{
+    background:#d35400;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+.menu{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:20px;
+    padding:30px;
+}
+
+.item{
+    width:200px;
+    background:white;
+    padding:20px;
+    text-align:center;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+
+.item:hover{
+    transform:scale(1.05);
+}

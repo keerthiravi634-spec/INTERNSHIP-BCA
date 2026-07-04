@@ -1,0 +1,55 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Segoe UI;
+}
+
+body{
+    background:linear-gradient(135deg,#4facfe,#00f2fe);
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.product{
+    display:flex;
+    background:white;
+    width:800px;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 5px 20px rgba(0,0,0,0.3);
+}
+
+.image img{
+    width:350px;
+    height:100%;
+}
+
+.details{
+    padding:30px;
+}
+
+.details h1{
+    margin-bottom:15px;
+}
+
+.details p{
+    margin-bottom:20px;
+    line-height:1.6;
+}
+
+.details h2{
+    color:#ff5722;
+    margin-bottom:20px;
+}
+
+button{
+    background:#ff5722;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:25px;
+    cursor:pointer;
+}

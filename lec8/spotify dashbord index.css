@@ -1,0 +1,35 @@
+body{
+    margin:0;
+    font-family:Arial;
+    background:#cd0202;
+    color:black;
+}
+
+.navbar{
+    background:#1DB954;
+    padding:15px;
+    text-align:center;
+}
+
+.container{
+    padding:30px;
+}
+
+.playlist{
+    display:flex;
+    gap:20px;
+}
+
+.box{
+    background:#282828;
+    padding:30px;
+    width:180px;
+    text-align:center;
+    border-radius:12px;
+    transition:0.3s;
+}
+
+.box:hover{
+    transform:scale(1.05);
+    background:#3a3a3a;
+}
